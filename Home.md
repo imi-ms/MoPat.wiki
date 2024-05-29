@@ -1,1 +1,1 @@
-Welcome to the MoPat wiki!
+# [MoPat Admin instructions](MoPat-Admin-instructions)
