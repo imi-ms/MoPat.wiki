@@ -751,12 +751,6 @@ Three different statistics can always be calculated simultaneously:
 2. The URL of the ODMToPDF converter for the metadata export can be specified here.
 3. The URI for the FHIR System namespaces.
 
-#### Orbis-Export
-![Orbis-Exporter](images/configuration_orbis.png)
-
-1. The name of the Orbis export can be changed here.
-2. The export path for the Orbis export can be entered here.
-3. By clicking on the plus sign, you can create/add another path.
 
 #### HL7-Export
 ![Configuration HL7-Export](images/configuration_hl7.png)
